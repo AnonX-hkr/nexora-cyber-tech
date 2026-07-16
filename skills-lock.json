@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "higgsfield-generate": {
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github",
+      "skillPath": "higgsfield-generate/SKILL.md",
+      "computedHash": "48a2928e6044847a2456ad87baa93c01c37ba181c186e62bc913234af1a480e2"
+    }
+  }
+}
